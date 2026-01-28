@@ -14,6 +14,10 @@ const messageSchema = new mongoose.Schema({
         type: String,
         enum: ['user', 'model'],
         default: 'user'
+    },
+    createdAt: {
+        type: Date,
+        default: Date.now
     }
 })
 
